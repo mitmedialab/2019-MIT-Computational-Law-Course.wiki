@@ -7,3 +7,4 @@ Operations and Technology Research at RiskGenius, an Artificial Intelligence / M
 * [LinkedIn](https://www.linkedin.com/in/bryangw/)
 * [Bryangw.me](https://bryangw.me/)
 * [Twitter](https://twitter.com/bryangwilson)
+* [Medium](https://medium.com/@bgw4g5)

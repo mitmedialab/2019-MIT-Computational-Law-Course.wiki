@@ -5,11 +5,11 @@ Daniel "Dazza" Greenwood is founder of CIVICS.com, a boutique provider of profes
 ---------
 **Key Links:**
 
-[Keybase keybase.io/civics](http://keybase.io/civics)
-[OneName onename.com/dazza](http://onename.com/dazza)
-[LinkedIn linkedin.com/in/DazzaGreenwood](http://LinkedIn linkedin.com/in/DazzaGreenwood
-[Google+ plus.google.com/+DazzaGreenwood](http://plus.google.com/+DazzaGreenwood)
-[Twitter @DazzaGreenwood](https://twitter.com/dazzagreenwood)
-[MIT Computational Law Research law.MIT.edu/Dazza](http://law.MIT.edu/Dazza)
-[MIT Blockchain Research MIT.edu/Blockchain](http://MIT.edu/Blockchain)
-[ORCID Researcher ID: orcid.org/0000-0003-1711-4541](http://orcid.org/0000-0003-1711-4541)
+* [Keybase keybase.io/civics](http://keybase.io/civics)
+* [OneName onename.com/dazza](http://onename.com/dazza)
+* [LinkedIn linkedin.com/in/DazzaGreenwood](http://LinkedIn linkedin.com/in/DazzaGreenwood
+* [Google+ plus.google.com/+DazzaGreenwood](http://plus.google.com/+DazzaGreenwood)
+* [Twitter @DazzaGreenwood](https://twitter.com/dazzagreenwood)
+* [MIT Computational Law Research law.MIT.edu/Dazza](http://law.MIT.edu/Dazza)
+* [MIT Blockchain Research MIT.edu/Blockchain](http://MIT.edu/Blockchain)
+* [ORCID Researcher ID: orcid.org/0000-0003-1711-4541](http://orcid.org/0000-0003-1711-4541)

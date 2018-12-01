@@ -1,0 +1,3 @@
+About Bill Rosenblatt:
+
+Bill Rosenblatt has 20 years of experience in technology business development, architecture, and marketing; publishing; new media; and online education. He has been a business development executive at a leading technology vendor, an IT executive at major publishing companies, and chief technology officer of a web startup.He has expertise in digital media technologies such as content management, digital rights management, streaming media, and publishing systems; and he has written, spoken, and been quoted in the press extensively on these and other subjects. Learn more about Bill Rosenblatt

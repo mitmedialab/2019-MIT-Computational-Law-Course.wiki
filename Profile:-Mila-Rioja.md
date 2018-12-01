@@ -1,3 +1,6 @@
+![img_0581](https://user-images.githubusercontent.com/2357755/49333921-f9856000-f595-11e8-82b5-fa98a939b3aa.jpg)
+
+
 Head of Legal Tech at Opice Blum, Bruno, Abrusio and Vainzof.
 
 Co-Organzier of São Paulo Legal Hackers (https://splegalhackers.wordpress.com/)

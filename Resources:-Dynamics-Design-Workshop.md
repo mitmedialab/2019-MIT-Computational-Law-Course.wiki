@@ -1,1 +1,1 @@
-placeholder
+There are eleven .pdf files available in the repo for the workshop, [here](https://github.com/mitmedialab/2019-MIT-Computational-Law-Course/tree/master/Dynamics-Design-Workshop)

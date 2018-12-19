@@ -1,5 +1,6 @@
-![houmanshadab](https://user-images.githubusercontent.com/2357755/50251146-eb667a80-03b0-11e9-8331-5a26f0a0523c.jpeg)
-**Houman Shadab** .  
+![houmanshadab](https://user-images.githubusercontent.com/2357755/50251146-eb667a80-03b0-11e9-8331-5a26f0a0523c.jpeg) .   
+
+**Houman Shadab**    
 Cofounder, Clause.io
 
 * [https://www.linkedin.com/in/houmanshadab](https://www.linkedin.com/in/houmanshadab)

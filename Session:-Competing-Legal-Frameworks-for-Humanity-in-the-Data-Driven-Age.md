@@ -1,1 +1,23 @@
-Elizabeth R.
+### TOPIC: Rights Expression Languages
+
+* Invited lecturer: [Elizabeth Renieris](https://github.com/mitmedialab/2019-MIT-Computational-Law-Course/wiki/Profile:-Elizabeth-Renieris)
+
+  * Pre-Reading Material: [Do we really want to “sell” ourselves? The risks of a property law paradigm for personal data ownership](https://medium.com/@hackylawyER/do-we-really-want-to-sell-ourselves-the-risks-of-a-property-law-paradigm-for-data-ownership-b217e42edffa)
+
+  * Video Session Link:
+
+
+## Top Questions/Comments:
+
+
+
+## Short Description
+
+Two competing approaches to our personal data-fueled economy are emerging. The first treats personal data as an asset capable of being transferred, traded, and commoditized through contract law (the "property approach”), while the second treat personal data as an extension of our identity, calling for a personal, non-transferable, intrinsic right in our data (the “rights-based approach”). The pace of technological change is accelerating the urgency of picking an approach or determining whether they can coexist. The topic that I would like to explore is how we can design guiding principles to resolve this tension and pave a realistic path forward.  
+
+
+----------
+
+## Participating Students
+
+    * [Student Name](student website/bio page)

@@ -1,1 +1,1 @@
-https://www.ibm.com/blockchain/hyperledger
+https://www.hyperledger.org/projects/fabric

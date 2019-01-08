@@ -5,7 +5,7 @@
 **Co-Organzier of São Paulo Legal Hackers (https://splegalhackers.wordpress.com/)**
 
 
-* Teacher Assistant at the 2019 MIT Computational Law Course (https://goo.gl/LW3KTJ);
+* Teaching Assistant at the 2019 MIT Computational Law Course (https://goo.gl/LW3KTJ);
 * Judge at the 2018 MIT Inclusive Innovation Challenge (https://goo.gl/AStXVL);
 * Mentor at the Brazil Conference by Harvard and MIT Hackathon (https://www.hackbrazil.com/);
 * Guest Speaker at the University College London in 2018 - "Hack the Law: an Interactive Exploration of jurimetrics, AI and Smart Contracts (https://goo.gl/ftJMTn);

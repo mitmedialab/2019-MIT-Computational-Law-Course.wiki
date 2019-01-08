@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/MilaRioja/Pictures/master/C.RIOJA-PIC%20small.png?token=Ah1S8bCTk8yci2sWx2mLGETycFIpBwwrks5cNNikwA%3D%3D)
+![](https://raw.githubusercontent.com/MilaRioja/Pictures/master/C%20Rioja%20Pic%20Course.png?token=Ah1S8RrDvGGUxVUejyRAMNXitV8PETCHks5cNNlNwA%3D%3D)
 
 **Head of Legal Tech at Opice Blum, Bruno, Abrusio and Vainzof.**
 

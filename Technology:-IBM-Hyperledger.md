@@ -14,8 +14,8 @@
 
 ## Presentation
 
-* Slides or other presentation materials to be added by IBM
+* slides and/or materials will appear here before the session
 
 ## Student Exercise
 
-* Student exercise to be added by IBM 
+* a description of an exercise will appear here before the session

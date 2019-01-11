@@ -6,7 +6,7 @@
 
   * Other suggested reading: _Reinventing Capitalism in the Age of Big Data_ by Viktor Mayer-Schonberger and Thomas Ramge; _The Age of Surveillance Capitalism_ by Shoshana Zuboff; _The Right of Publicity: Privacy Reimagined for a Public World_ by Jennifer E. Rothman
 
-  * Video Session Link:
+  * Video Session Link:https://www.youtube.com/watch?v=I5bTs6vbN5M&feature=youtu.be
 
 
 ## Top Questions/Comments:

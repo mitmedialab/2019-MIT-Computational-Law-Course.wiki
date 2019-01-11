@@ -4,6 +4,8 @@
 
   * Pre-Reading Material: [Do we really want to “sell” ourselves? The risks of a property law paradigm for personal data ownership](https://medium.com/@hackylawyER/do-we-really-want-to-sell-ourselves-the-risks-of-a-property-law-paradigm-for-data-ownership-b217e42edffa)
 
+ * Other suggested reading: Reinventing Capitalism in the Age of Big Data by Viktor Mayer-Schonberger and Thomas Ramge; The Age of Surveillance Capitalism by Shoshana Zuboff; The Right of Publicity by Jennifer E. Rothman
+
   * Video Session Link:
 
 

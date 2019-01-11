@@ -1,4 +1,4 @@
-### TOPIC: Rights Expression Languages
+### TOPIC: Legal Frameworks for Identity and Personal Data
 
 * Invited lecturer: [Elizabeth Renieris](https://github.com/mitmedialab/2019-MIT-Computational-Law-Course/wiki/Profile:-Elizabeth-Renieris)
 

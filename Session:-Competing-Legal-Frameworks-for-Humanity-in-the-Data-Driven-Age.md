@@ -4,7 +4,7 @@
 
   * Pre-Reading Material: [Do we really want to “sell” ourselves? The risks of a property law paradigm for personal data ownership](https://medium.com/@hackylawyER/do-we-really-want-to-sell-ourselves-the-risks-of-a-property-law-paradigm-for-data-ownership-b217e42edffa)
 
-  * Other suggested reading: _Reinventing Capitalism in the Age of Big Data_ by Viktor Mayer-Schonberger and Thomas Ramge; _The Age of Surveillance Capitalism_ by Shoshana Zuboff; _The Right of Publicity: Privacy Reimagined for a Public World_ by Jennifer E. Rothman; https://www.technologyreview.com/s/612588/its-time-for-a-bill-of-data-rights/
+  * Other suggested reading: _Reinventing Capitalism in the Age of Big Data_ by Viktor Mayer-Schonberger and Thomas Ramge; _The Age of Surveillance Capitalism_ by Shoshana Zuboff; _The Right of Publicity: Privacy Reimagined for a Public World_ by Jennifer E. Rothman; Martin Tisne, "It's Time for a Data Bill of Rights," at https://www.technologyreview.com/s/612588/its-time-for-a-bill-of-data-rights/
 
   * Video Session Link:https://www.youtube.com/watch?v=I5bTs6vbN5M&feature=youtu.be
 
